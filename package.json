@@ -1,0 +1,15 @@
+{
+  "name": "mockmate-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix mockmate run dev -- --host 127.0.0.1",
+    "dev:admin": "npm --prefix mockmate-admin run dev -- --host 127.0.0.1",
+    "dev:server": "npm --prefix mockmate-server run dev",
+    "build:user": "npm --prefix mockmate run build",
+    "build:admin": "npm --prefix mockmate-admin run build"
+  },
+  "dependencies": {
+    "mongoose": "^9.9.3"
+  }
+}
